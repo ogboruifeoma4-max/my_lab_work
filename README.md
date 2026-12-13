@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/github/1495028590.svg)](https://doi.org/10.5281/zenodo.25166371)
 # my_lab_work
 
 I built this model during the computer-aided drug design bootcamp run by The
